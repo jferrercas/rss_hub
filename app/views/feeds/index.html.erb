@@ -1,0 +1,13 @@
+<div class="flex items-center justify-between mb-6">
+  <h1 class="text-2xl font-semibold">Feeds</h1>
+  <%= link_to "Nuevo Feed", new_feed_path, class: "px-4 py-2 rounded bg-slate-900 text-white" %>
+</div>
+<div class="grid md:grid-cols-2 gap-4">
+  <% @feeds.each do |feed| %>
+    <div class="p-4 rounded-2xl bg-white shadow">
+      <h2 class="text-lg font-semibold"><%= link_to feed.name, feed %></h2>
+      <p class="text-sm text-slate-600"><%= feed.description %></p>
+      <div class="mt-2 text-sm">RSS público: <code><%= public_feed_url(feed) %></code></div>
+    </div>
+  <% end %>
+</div>
