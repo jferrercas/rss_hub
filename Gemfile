@@ -63,7 +63,7 @@ group :test do
   gem "capybara"
   gem "selenium-webdriver"
 end
-gem "feedjira", "~> 3.2"
+gem "feedjira", "~> 4.0"
 gem "httpx", "~> 1.3"
 gem "nokogiri", "~> 1.16"
 gem "friendly_id", "~> 5.5"
