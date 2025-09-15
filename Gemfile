@@ -65,6 +65,6 @@ group :test do
 end
 gem "feedjira", "~> 3.2"
 gem "httpx", "~> 1.3"
-gem "nokogiri", "~> 1.16"
+gem "nokogiri", "~> 1.18"
 gem "friendly_id", "~> 5.5"
 gem "kaminari", "~> 1.2"
