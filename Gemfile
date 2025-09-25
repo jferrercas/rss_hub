@@ -64,7 +64,7 @@ group :test do
   gem "selenium-webdriver"
 end
 gem "feedjira", "~> 3.2"
-gem "httpx", "~> 1.3"
+gem "httpx", "~> 1.6"
 gem "nokogiri", "~> 1.16"
 gem "friendly_id", "~> 5.5"
 gem "kaminari", "~> 1.2"
